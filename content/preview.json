@@ -3597,7 +3597,7 @@
        "key": "performances/upcoming-list/t1",
        "kind": "photo",
        "what": "Photo",
-       "value": "Geeta_Jayanti.jpg",
+       "value": "https://drive.google.com/file/d/1ffkPxORk2hV0sjhYyVgtE2n8b1bI-beO/view?usp=drive_link",
        "alt": "A dancer of Abhinava Dance Company"
       },
       {
@@ -8586,8 +8586,14 @@
    ]
   }
  },
- "drive": {},
+ "drive": {
+  "1ffkPxORk2hV0sjhYyVgtE2n8b1bI-beO": {
+   "name": "Geeta_Jayanti.jpg",
+   "modified": "2026-11-29T06:36:03.422Z",
+   "mimeType": "image/jpeg"
+  }
+ },
  "by": "dharithribhide@gmail.com",
- "at": "2026-11-29T06:38:28.212Z",
- "hash": "H9iQCLnk2oljWttX"
+ "at": "2026-11-29T06:39:30.969Z",
+ "hash": "bTvGbFaS2U2rcUzN"
 }
