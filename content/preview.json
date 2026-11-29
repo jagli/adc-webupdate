@@ -3597,7 +3597,7 @@
        "key": "performances/upcoming-list/t1",
        "kind": "photo",
        "what": "Photo",
-       "value": "https://drive.google.com/file/d/1tX1BKjv4MK0rTi3qIlC4fePZuEXuNfk0/view?usp=drive_link",
+       "value": "Geeta_Jayanti.jpg",
        "alt": "A dancer of Abhinava Dance Company"
       },
       {
@@ -3610,13 +3610,13 @@
        "key": "performances/upcoming-list/t3",
        "kind": "text",
        "what": "Featured event (pick from the list)",
-       "value": "Bharatanrityam solo by Smt. Nirupama Rajendra"
+       "value": "Krishnam Vande Jagadgurum"
       },
       {
        "key": "performances/upcoming-list/t4",
        "kind": "text",
        "what": "Date line (filled in when you pick)",
-       "value": "30 Dec 2026"
+       "value": "20 Dec 2026"
       },
       {
        "key": "performances/upcoming-list/t5",
@@ -8586,14 +8586,8 @@
    ]
   }
  },
- "drive": {
-  "1tX1BKjv4MK0rTi3qIlC4fePZuEXuNfk0": {
-   "name": "Chennai_f.jpg",
-   "modified": "2026-11-26T07:32:13.732Z",
-   "mimeType": "image/jpeg"
-  }
- },
- "by": "info@abhinavadancecompany.com",
- "at": "2026-11-29T06:02:52.216Z",
- "hash": "5BR/q8h2KxvVvODN"
+ "drive": {},
+ "by": "dharithribhide@gmail.com",
+ "at": "2026-11-29T06:38:28.212Z",
+ "hash": "H9iQCLnk2oljWttX"
 }
