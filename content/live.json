@@ -3687,6 +3687,13 @@
          }
         },
         {
+         "key": "new-44",
+         "show": true,
+         "cells": {
+          "Item": "**20 Dec 2026** — *Krishnam Vande Jagadgurum*: International Geeta Jayanti in Ujjain, organized by Shri Krishna Paatheya Nyaas in collaboration with Culture Department, Government of Madhya Pradesh"
+         }
+        },
+        {
          "key": "performances/upcoming-list/1/5",
          "show": false,
          "cells": {
@@ -3708,7 +3715,7 @@
          }
         },
         {
-         "key": "new-48",
+         "key": "new-49",
          "show": true,
          "cells": {
           "Item": "**15 Jan 2027** — *Bahurang*: SOMA – Festival for the Arts at Shankaraa Foundation, Bangalore, organized by Shankaraa Foundation"
